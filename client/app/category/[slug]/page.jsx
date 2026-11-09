@@ -367,19 +367,19 @@ export default async function CategoryPage({ params }) {
         </p>
         <ul className="space-y-3 text-gray-600 dark:text-gray-400">
           <li className="flex items-center gap-2">
-            <span className="text-green-500">✅</span>
+            <span className="text-green-500">✔️</span>
             Compare prices from multiple stores instantly
           </li>
           <li className="flex items-center gap-2">
-            <span className="text-green-500">✅</span>
+            <span className="text-green-500">✔️</span>
             Always find the cheapest price first
           </li>
           <li className="flex items-center gap-2">
-            <span className="text-green-500">✅</span>
+            <span className="text-green-500">✔️</span>
             Save time - no need to check multiple websites
           </li>
           <li className="flex items-center gap-2">
-            <span className="text-green-500">✅</span>
+            <span className="text-green-500">✔️</span>
             100% free to use - no signup required
           </li>
         </ul>
@@ -399,7 +399,7 @@ export default async function CategoryPage({ params }) {
               <li key={index} className="flex items-start gap-3 
               text-gray-600 dark:text-gray-400">
                 <span className="text-blue-500 font-bold 
-                flex-shrink-0">{index + 1}.</span>
+                shrink-0">{index + 1}.</span>
                 {tip}
               </li>
             ))}

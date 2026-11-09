@@ -21,9 +21,9 @@ export const metadata = {
   metadataBase: new URL("https://www.peakcheap.com"),
   title: {
     template: "%s | PeakCheap",
-    default: "PeakCheap - The Open Price Comparison Engine"
+    default: "PeakCheap: Compare Prices & Find Cheapest Deals"
   },
-  description: "PeakCheap is the open price comparison engine.Compare prices from eBay and AliExpress instantly to find the cheapest deals without checking every store yourself.",
+  description: "Instantly compare prices from eBay and AliExpress to find the cheapest deal. Search any product, compare stores, and save money — 100% free, no signup.",
 
   // Add icons here !
   icons: {
@@ -67,8 +67,8 @@ export const metadata = {
     canonical: "https://www.peakcheap.com",
   },
    openGraph: {
-    title: "PeakCheap - The Open Price Comparison Engine",
-    description: "Compare prices from eBay & AliExpress instantly!",
+    title: "PeakCheap – Compare Prices & Find Cheapest Deals Online",
+    description: "Compare prices from eBay & AliExpress instantly. Find cheapest deals and save money - 100% free!",
     url: "https://www.peakcheap.com",
     siteName: "PeakCheap",
     type: "website",
@@ -76,8 +76,8 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "PeakCheap - The Open Price Comparison Engine",
-    description: "Compare prices instantly and save money!",
+    title: "PeakCheap - Compare Prices & Find Cheapest Deals",
+    description: "Compare prices instantly and save money - 100% free!",
     site: "@peakcheap",
   },
   verification: {

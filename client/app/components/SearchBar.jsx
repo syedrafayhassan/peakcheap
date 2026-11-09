@@ -25,8 +25,8 @@ export default function SearchBar() {
       {/* Heading */}
       <h1
         className="max-sm:text-3xl text-5xl font-extrabold text-gray-900 text-center mb-4 leading-tight">
-        <span className="text-blue-600"> Find Cheapest Deals  </span> & <br />
-        Compare Prices 
+        <span className="text-blue-600"> Compare Prices  </span> & <br />
+        Find Cheapest Deals
       </h1>
 
      
@@ -51,7 +51,7 @@ export default function SearchBar() {
        {/* Subheading */}
       <p
         className="max-sm:text-xs max-sm:px-7 max-sm:w-dvw text-gray-600 tracking-[0.5px] mb-4 text-center max-w-2xl w-[40%] text-[16px] mt-8">
-        PeakCheap compares prices from multiple online stores so you can find the best deal without checking every store yourself.
+       PeakCheap instantly compares prices from eBay and AliExpress so you always find the cheapest deal without checking every store yourself.
       </p>
 
       {/* Popular Searches */}
