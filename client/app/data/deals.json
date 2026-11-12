@@ -1,0 +1,55 @@
+{
+    "lastUpdated": "2026-11-11",
+    "deals": [
+        {
+            "id": 1,
+            "title": "Apple iPhone 14 128GB Unlocked",
+            "price": 297.89,
+            "image": "https://i.ebayimg.com/images/g/your-image",
+            "url": "https://i.ebay.com/itm/your-itemid",
+            "platform": "ebay",
+            "category": "phones",
+            "badge": "Hot Deal"
+        },
+        {
+            "id": 2,
+            "title": "Apple iPhone 14 128GB Unlocked",
+            "price": 297.89,
+            "image": "https://i.ebayimg.com/images/g/your-image",
+            "url": "https://i.ebay.com/itm/your-itemid",
+            "platform": "ebay",
+            "category": "phones",
+            "badge": "Hot Deal"
+        },
+        {
+            "id": 3,
+            "title": "Apple iPhone 14 128GB Unlocked",
+            "price": 297.89,
+            "image": "https://i.ebayimg.com/images/g/your-image",
+            "url": "https://i.ebay.com/itm/your-itemid",
+            "platform": "ebay",
+            "category": "phones",
+            "badge": "Hot Deal"
+        },
+        {
+            "id": 4,
+            "title": "Apple iPhone 14 128GB Unlocked",
+            "price": 297.89,
+            "image": "https://i.ebayimg.com/images/g/your-image",
+            "url": "https://i.ebay.com/itm/your-itemid",
+            "platform": "ebay",
+            "category": "phones",
+            "badge": "Hot Deal"
+        },
+        {
+            "id": 5,
+            "title": "Apple iPhone 14 128GB Unlocked",
+            "price": 297.89,
+            "image": "https://i.ebayimg.com/images/g/your-image",
+            "url": "https://i.ebay.com/itm/your-itemid",
+            "platform": "ebay",
+            "category": "phones",
+            "badge": "Hot Deal"
+        }
+    ]
+}
