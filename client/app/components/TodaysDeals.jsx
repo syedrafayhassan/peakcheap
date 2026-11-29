@@ -1,7 +1,6 @@
 "use client"
 import { useState, useEffect } from "react"
 import deals from "../data/deals.json"
-import { imageConfigDefault } from "next/dist/shared/lib/image-config";
 
 export default function TodaysDeals() {
     const [timeLeft, setTimeLeft] = useState('');

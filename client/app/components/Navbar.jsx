@@ -2,6 +2,9 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import Image from "next/image";
+import LogoImg from "../../public/LOGO SVG.svg"
+
 
 export default function Navbar() {
 
@@ -14,7 +17,12 @@ export default function Navbar() {
       justify-between py-2">
         <Link href="/" className="max-sm:text-lg text-2xl font-extrabold 
         text-blue-600">
-           PeakCheap
+           <Image 
+           className="h-11 w-auto"
+          src={LogoImg}
+          alt="Picture of the logo"
+
+           />
         </Link>
 
         {/* Desktop Menu */}

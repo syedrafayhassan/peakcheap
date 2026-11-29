@@ -1,5 +1,6 @@
 import { Redis } from "@upstash/redis";
 import { NextResponse } from "next/server";
+import { verifyAdminToken } from "@/app/utils/adminAuth";
 
 const redis = new Redis ({
     url: process.env.UPSTASH_REDIS_REST_URL,
@@ -33,11 +34,9 @@ export async function GET() {
 // POST - Save deals (admin only!)
 export async function POST(request) {
     try {
-        // Check admin password!
-        const authHeader = request.headers.get('authorization');
-        const adminPassword = process.env.ADMIN_PASSWORD
+        // Use JWT verification not plain password!
 
-        if(!authHeader || authHeader !== `Bearer ${adminPassword}`){
+        if(!verifyAdminToken(request)){
             return NextResponse.json(
                 { error: 'Unauthorized' },
                 { status: 401 }
@@ -68,10 +67,8 @@ export async function POST(request) {
 // DELETE - Clear deals (admin only!)
 export async function DELETE(request) {
     try {
-        const authHeader = request.headers.get('authorization');
-        const adminPassword = process.env.ADMIN_PASSWORD;
-
-        if(!authHeader || authHeader !== `Bearer ${adminPassword}`) {
+        // Use JWT verification
+        if(!verifyAdminToken(request)) {
             return NextResponse.json(
                 { error: 'Unauthorized' },
                 { status: 401 }

@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export const metadata = {
   title: "Privacy Policy - PeakCheap",
-  description: "Privacy Policy for PeakCheap.",
+  description: "Read PeakCheap's privacy policy to understand how we colect, use and protect your data when you use our free price comparsion serice.",
   alternates: {
     canonical: "https://www.peakcheap.com/privacy",
   },

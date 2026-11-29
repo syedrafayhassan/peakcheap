@@ -1,13 +1,13 @@
 import Link from "next/link";
 import Image from 'next/image';
-import logoimg from "../public/404_image.png"
+import logoimg from "../public/404_image2.webp"
 import homeIcon from "../public/home.png"
 
 export default function NotFound() {
   return (
     <div className="min-h-screen flex item-center items-center justify-center my-8">
       <div className="text-center px-4">
-        <div className="text-8xl mb-6"> <Image className="w-132 h-72" src={logoimg} alt="404 image" preload={true}  aria-label="404 Image" /></div>
+        <div className="text-8xl mb-6"> <Image className="w-132 h-72" src={logoimg} alt="404 image" preload={true} placeholder="blur" aria-label="404 Image" /></div>
         <h1 className="text-4xl font-extrabold text-gray-900 mb-4">
             Page Not Found!
         </h1>

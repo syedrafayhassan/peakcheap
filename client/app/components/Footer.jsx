@@ -57,6 +57,38 @@ export default function Footer(){
   </ul>
 
 </div>
+
+{/* Add after Popular Deals column */}
+<div className="flex flex-col max-sm:px-2.5 items-center max-sm:flex-col max-sm:items-start max-sm:pt-3.5 py-4">
+  <h4 className="font-bold text-gray-800 max-sm:text-sm dark:text-white mb-3">
+    Categories
+  </h4>
+  <ul className="space-y-2 flex justify-between gap-1.5 max-sm:gap-3 flex-wrap items-baseline">
+    {[
+      { name: 'Phones', slug: 'phones' },
+      { name: 'Laptops', slug: 'laptops' },
+      { name: 'Watches', slug: 'watches' },
+      { name: 'Fashion', slug: 'fashion' },
+      { name: 'Sports', slug: 'sports' },
+      { name: 'Cameras', slug: 'cameras' },
+    ].map((cat) => (
+      <li key={cat.slug}>
+        <a
+        href={`/category/${cat.slug}`}
+        className="text-gray-500 dark:text-gray-400 font-medium max-sm:pl-0 sm:hover:text-[#101828} sm:hover:font-bold text-sm transition p-2 border-gray-200 rounded-full"
+        >
+          {cat.name}
+        </a>
+      </li>
+    ))}
+  </ul>
+</div>
+
+
+
+
+
+
         {/* { Copyright } */}
             <div className="max-w-6xl flex justify-end max-sm:col-span-2  max-sm:gap-3.5 max-sm:flex-col-reverse max-sm:py-3.5 items-center">
        
