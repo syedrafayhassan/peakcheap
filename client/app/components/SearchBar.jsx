@@ -33,7 +33,7 @@ export default function SearchBar() {
 
       {/* Search Box */}
       <div
-        className=" w-[88%] flex flex-col max-w-2xl bg-white rounded-2xl shadow-xl mt-4! border border-gray-100 overflow-hidden">
+        className="w-[88%] flex max-sm:flex-col max-w-2xl bg-white rounded-2xl shadow-xl mt-4! border border-gray-100 overflow-hidden">
         <input
           type="text"
           placeholder= {emptySearch ? emptySearch : "Search anything you want"}
@@ -74,7 +74,7 @@ amazing deals at the lowest prices
                 setQuery(item);
                 router.push(`/search?query=${item}`);
               }}
-              className="bg-white max-sm:text-lg text-gray-500 p-2! my-2.5 rounded-full text-sm sm:hover:text-[#101828] sm:hover:font-bold transition-all cursor-pointer"
+              className="bg-white text-[16px] text-gray-500 p-2! my-2.5 rounded-full sm:hover:text-[#101828] sm:hover:font-bold transition-all cursor-pointer"
             >
               {item}
             </button>
