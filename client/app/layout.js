@@ -64,7 +64,7 @@ export const metadata = {
     "budget shopping finder"
   ],
   alternates: {
-    canonical: "https://www.peakcheap.com",
+    canonical: "/",
   },
    openGraph: {
     title: "PeakCheap – Compare Prices & Find Cheapest Deals Online",

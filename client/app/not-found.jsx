@@ -18,7 +18,7 @@ export default function NotFound() {
       aria-label="Go to homepage"
     >
       <Image 
-        src="/home.png" 
+        src="/home(PS).png" 
         alt="" // Left blank because the aria-label on the link handles accessibility
         width={32}
         height={32}

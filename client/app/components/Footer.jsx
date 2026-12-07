@@ -5,10 +5,10 @@ import Link from "next/link";
 
 export default function Footer(){
     return(
-        <footer className="bg-gray-50 border-t px-6 border-gray-200 max-sm:mx-auto grid grid-cols-4 grid-rows-1 text-center gap-1.25 max-sm:grid-cols-[9rem_9rem] max-sm:grid-rows-[1fr_auto_auto]">
+        <footer className="bg-gray-50 border-t max-sm:pt-4 px-6 border-gray-200 max-sm:mx-auto grid grid-cols-4 grid-rows-1 text-center gap-1.25 max-sm:grid-cols-[9rem_9rem] max-sm:grid-rows-[1fr_auto_auto]">
               {/* Quick Links */}
 <div className="flex flex-col max-sm:px-2.5 items-center max-sm:flex-col max-sm:pt-3.5 py-4">
-  <h3 className=" flex items-center w-[22%] max-sm:text-sm max-sm:py-3.5 max-sm:w-full max-sm:pt-0 font-bold text-gray-800">
+  <h3 className=" flex items-center w-[22%] max-sm:text-lg max-sm:py-3.5 max-sm:w-full max-sm:pt-0 font-bold text-gray-800">
     Company
   </h3>
   <ul className="space-y-2 flex gap-3 flex-wrap items-baseline">
@@ -30,7 +30,7 @@ export default function Footer(){
 
 {/* Popular Deals Column */}
 <div className=" flex flex-col max-sm:px-2.5 items-center max-sm:flex-col max-sm:items-start max-sm:pt-3.5 py-4">
-  <h4 className="font-bold text-gray-800 max-sm:text-sm dark:text-white mb-3">
+  <h4 className="font-bold text-gray-800 max-sm:text-lg dark:text-white mb-3">
     Popular Deals
   </h4>
 
@@ -60,10 +60,10 @@ export default function Footer(){
 
 {/* Add after Popular Deals column */}
 <div className="flex flex-col max-sm:px-2.5 items-center max-sm:flex-col max-sm:items-start max-sm:pt-3.5 py-4">
-  <h4 className="font-bold text-gray-800 max-sm:text-sm dark:text-white mb-3">
+  <h4 className="font-bold text-gray-800 max-sm:text-lg dark:text-white mb-3">
     Categories
   </h4>
-  <ul className="space-y-2 flex justify-between gap-1.5 max-sm:gap-3 flex-wrap items-baseline">
+  <ul className="space-y-2 flex max-sm:block max-sm:text-left justify-between gap-1.5 max-sm:gap-3 flex-wrap items-baseline">
     {[
       { name: 'Phones', slug: 'phones' },
       { name: 'Laptops', slug: 'laptops' },
